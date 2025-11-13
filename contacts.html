@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts-Cabex</title>
+    <link rel="stylesheet" href="../font-awesome/css/all.min.css">
+    <style>
+    *{
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        body{
+            background-color: #F5F8FA;
+        }
+        header{
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightgray;
+            padding: 5px;
+            border-bottom: 1px solid lightgray;
+        }
+        header img {
+            width: 100px;
+            height: 100px;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar input {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px 0 0 3px;
+            outline: none;
+        }
+
+        .search-bar button {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 0 3px 3px 0;
+            cursor: pointer;
+        }
+
+        .search-bar button:hover {
+            background-color: #2980b9;
+        }
+
+        .coins{
+            display: flex;
+            gap: 20px;
+            padding-right: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .coins a:last-child{
+            border-radius: 999px;
+            background-color: rgb(79, 214, 26);
+            padding: 10px;
+            color: white;
+            width: 90px;
+            text-align: center;
+        }
+    /* ====== Style Section Contact - CABEX ====== */
+.contact-section {
+  background-color: #f5f8fc;
+  padding: 80px 20px;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #1d3557;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.titre-contact {
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(42, 204, 20);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.texte-intro {
+  color: #4a6070;
+  font-size: 1rem;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+/* Grille */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-bottom: 50px;
+}
+
+/* Informations */
+.infos-contact {
+  text-align: left;
+}
+
+.infos-contact h3 {
+  color: rgb(42, 204, 20);
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.infos-contact p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: #4a6070;
+}
+
+.infos-contact i {
+  color: rgb(42, 204, 20);
+  margin-right: 8px;
+}
+
+/* Réseaux sociaux */
+.reseaux {
+  margin-top: 15px;
+}
+
+.reseaux a {
+  display: inline-block;
+  background: rgb(42, 204, 20);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 50%;
+  text-align: center;
+  margin-right: 10px;
+  transition: background 0.3s;
+}
+
+.reseaux a:hover {
+  background: #1d3557;
+}
+
+/* Formulaire */
+.form-contact {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.champ {
+  margin-bottom: 20px;
+}
+
+.champ label {
+  display: block;
+  margin-bottom: 8px;
+  color: rgb(42, 204, 20);
+  font-weight: 500;
+}
+
+.champ input,
+.champ textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccd6e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #333;
+  transition: border-color 0.3s;
+}
+
+.champ input:focus,
+.champ textarea:focus {
+  border-color: rgb(42, 204, 20);
+  outline: none;
+}
+
+.btn-envoyer {
+  background-color: #003366;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-envoyer:hover {
+  background-color: #1d3557;
+}
+
+/* Carte */
+.map-container {
+  margin-top: 40px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.map-container img {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .infos-contact {
+    text-align: center;
+  }
+}
+/* Styles du footer */ 
+  footer{
+     background: #333;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+footer .reseaux {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+footer img {
+    width: 100px;
+    height: 100px;
+}
+.reseaux {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.reseaux i {
+    font-size: 20px;
+}
+.reseaux i:hover {
+    text-decoration: underline;
+}
+.reseaux .fa-envelope{
+    color: crimson;
+}
+.reseaux .fa-facebook{
+   color: blue;
+   background-color: white;
+   border-radius: 50%;
+}
+.reseaux .fa-instagram{
+    background: radial-gradient(circle at 30% 107%,#fdf497 0%, #fdf497 5%,#fd5949 45%, #d6249f 60%, #285AEB 90%);
+   width: 15px;
+   border-radius: 4px;
+}
+.reseaux .fa-twitter {
+   color: dodgerblue;
+    border-radius: 50%;
+}
+.reseaux .fa-snapchat{
+  background-color:white ;
+  border-radius: 50%;
+  color: rgb(226, 226, 26);
+}
+.reseaux .fa-whatsapp{
+  background-color: rgb(21, 197, 21);
+  color: white;
+  border-radius: 50%;
+}
+.reseaux span {
+    color: white;
+    margin-left: 10px;
+}
+.foot{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.foot img {
+    width: 50px;
+    height: 50px;
+    margin-top: 5px;
+}
+.conf {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.conf a {
+    text-decoration: none;
+    color: white;
+}
+.conf a:hover{
+    text-decoration: underline;
+}
+.conf input {
+    padding: 15px;
+    outline: none;
+}
+.conf input:focus {
+    border: 1px solid rgb(42, 204, 20) ;
+}
+.conf p {
+    font-style: italic;
+}
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(37, 179, 18);
+    color: white;
+    border-radius: 5px;
+    scroll-behavior: smooth;
+}
+    </style>
+</head>
+<body>
+    <header id="top">
+        <img src="../ImagesCBX/logoCABEX.png"alt="Logo de CA">
+       <form class="search-bar">
+            <input type="search" placeholder="Rechercher...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="coins">
+            <a href="../htmlCB/index.html">Accueil</a>
+            <a href="../htmlCB/vision.html" >Vision</a>
+            <a href="../htmlCB/mission.html" >Mission</a>
+            <a href="../htmlCB/apropos.html" >A propos</a>
+            <a href="../htmlCB/services.html">Nos services</a>
+            <a href="../htmlCB/contacts.html" >Contacts</a>
+        </div>
+    </header>
+    <!-- ====== Section Contact - CABEX ====== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <h2 class="titre-contact">Contactez-nous</h2>
+    <p class="texte-intro">
+      Vous avez une question, un besoin en gestion comptable ou en conseil fiscal ?
+      <strong>CABEX</strong> est à votre écoute.
+    </p>
+
+    <div class="contact-grid">
+      <!-- Informations de contact -->
+      <div class="infos-contact">
+        <h3>Nos coordonnées</h3>
+        <p><i class="fas fa-location-dot"></i> Avenue de l’Indépendance, Bujumbura</p>
+        <p><i class="fas fa-phone"></i> +257 79 123 456</p>
+        <p><i class="fas fa-envelope"></i> contact@cabex.com</p>
+        <p><i class="fas fa-clock"></i> Lun - Ven : 8h00 - 17h00</p>
+
+      </div>
+
+      <!-- Formulaire de contact -->
+      <form class="form-contact" action="#" method="post">
+        <div class="champ">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
+        </div>
+
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" placeholder="exemple@cabex.com" required>
+        </div>
+
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-envoyer">Envoyer le message</button>
+      </form>
+    </div>
+
+    <!-- Carte (optionnelle) -->
+    <div class="map-container">
+      <img src="../ImagesCBX/Capture.PNG" alt="">
+    </div>
+  </div>
+</section>
+ <footer>
+        <div class="reseaux">
+            <div class="res1">
+                <i class="fas fa-envelope"></i>
+                <span>cabexburundi@gmail.com</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-facebook"></i> 
+                <span>Cabex Burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-instagram"></i>
+                <span>CABEXbi</span> 
+            </div>
+            <div class="res1">
+                <i class="fab fa-tiktok"></i>
+                <span>CABEX burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-twitter"></i>
+                <span>CABEXBI</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-snapchat"></i>
+                <span>Cabinet Cabex</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-github"></i>
+              <span>cabexComptable</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-whatsapp"></i>
+              <span>+25762401187</span>
+            </div>
+        </div>
+        <div class="conf">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politiques de confidentialité</a>
+            <p>Transparence-Confiance-Rigueur</p>
+           <input type="text" placeholder="Faites un commentaire">
+           <p class="auteur">BIU-BST 12-015-2024</p>
+        </div>
+    </footer>
+    <p class="foot"><img src="../ImagesCBX/logoo2.png" alt="">&copy; 2025 CABEX Burundi - Tous droits réservés.</p>
+     <a href="#top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+</body>
+</html>

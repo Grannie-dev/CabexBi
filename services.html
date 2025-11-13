@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services-CABEX</title>
+    <link rel="stylesheet" href="../font-awesome/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+        }
+          header{
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lightgray;
+    padding: 5px;
+    border-bottom: 1px solid lightgray;
+}
+header img {
+    width: 100px;
+    height: 100px;
+}
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px 0 0 3px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-left: none;
+    background-color: #3498db;
+    color: white;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #2980b9;
+}
+
+.coins{
+    display: flex;
+    gap: 20px;
+    padding-right: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.coins a:last-child{
+    border-radius: 999px;
+    background-color: rgb(79, 214, 26);
+    padding: 10px;
+    color: white;
+    width: 90px;
+    text-align: center;
+}
+/*Photos et videos et audios */
+.vid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.vid video{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.photo {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 20px;
+}
+.photo img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+/* Styles du footer */
+  footer{
+     background: #333;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+footer .reseaux {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+footer img {
+    width: 100px;
+    height: 100px;
+}
+.reseaux {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.reseaux i {
+    font-size: 20px;
+}
+.reseaux i:hover {
+    text-decoration: underline;
+}
+.reseaux .fa-envelope{
+    color: crimson;
+}
+.reseaux .fa-facebook{
+   color: blue;
+   background-color: white;
+   border-radius: 50%;
+}
+.reseaux .fa-instagram{
+    background: radial-gradient(circle at 30% 107%,#fdf497 0%, #fdf497 5%,#fd5949 45%, #d6249f 60%, #285AEB 90%);
+   width: 15px;
+   border-radius: 4px;
+}
+.reseaux .fa-twitter {
+   color: dodgerblue;
+    border-radius: 50%;
+}
+.reseaux .fa-snapchat{
+  background-color:white ;
+  border-radius: 50%;
+  color: rgb(226, 226, 26);
+}
+.reseaux .fa-whatsapp{
+  background-color: rgb(21, 197, 21);
+  color: white;
+  border-radius: 50%;
+}
+.reseaux span {
+    color: white;
+    margin-left: 10px;
+}
+.foot{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.foot img {
+    width: 50px;
+    height: 50px;
+    margin-top: 5px;
+}
+.conf {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.conf a {
+    text-decoration: none;
+    color: white;
+}
+.conf a:hover{
+    text-decoration: underline;
+}
+.conf input {
+    padding: 15px;
+    outline: none;
+}
+.conf input:focus {
+    border: 1px solid rgb(42, 204, 20) ;
+}
+.conf p {
+    font-style: italic;
+}
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(37, 179, 18);
+    color: white;
+    border-radius: 5px;
+    scroll-behavior: smooth;
+}
+.autres {
+    display: flex;
+    gap: 30px;
+    place-content: center;
+}
+.autres img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+    </style>
+</head>
+<body>
+     <header id="top">
+        <img src="../ImagesCBX/logoCABEX.png"alt="Logo de CA">
+       <form class="search-bar">
+            <input type="search" placeholder="Rechercher...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="coins">
+            <a href="../htmlCB/index.html">Accueil</a>
+            <a href="../htmlCB/vision.html" >Vision</a>
+            <a href="../htmlCB/mission.html" >Mission</a>
+            <a href="../htmlCB/apropos.html" >A propos</a>
+            <a href="../htmlCB/contacts.html" >Contacts</a>
+        </div>
+    </header>
+    <div class="vid">
+        <video src="../ImagesCBX/Download.mp4"controls></video>
+        <video src="../ImagesCBX/Download.mp4" controls></video>
+        <video src="../ImagesCBX/Download.mp4" controls></video>
+        <video src="../ImagesCBX/Download.mp4" controls></video>
+    </div>
+    <div class="photo">
+        <img src="../ImagesCBX/Trajectoire Expertise Comptable - What Services Can an Accounting Firm Provide You_ (1).jpeg" alt="">
+        <p>
+            Chez CABEX, nous assurons une tenue de comptabilité rigoureuse, adaptée à la réalité de chaque entreprise.
+Nous accompagnons les dirigeants dans la gestion quotidienne de leurs opérations financières avec précision et transparence.
+        </p>
+        <p>Notre objectif est de produire des états financiers fiables, qui reflètent fidèlement la situation de votre entreprise à tout moment.
+Grâce à des outils modernes et un suivi régulier, vos enregistrements comptables sont tenus à jour en permanence.</p>
+        <img src="../ImagesCBX/6 points à retenir avant de choisir un expert en comptabilité à Orléans.jpeg" alt="">
+        <p>Nous prenons en charge la saisie comptable, la gestion des pièces justificatives, et le suivi des comptes clients et fournisseurs.
+Chaque opération est vérifiée afin d'assurer la conformité avec les normes locales et internationales.</p>
+        <p>Avec CABEX, la comptabilité devient un outil de gestion et non une simple obligation administrative.Le service d'audit de CABEX vise à garantir la fiabilité et la sincérité des états financiers de votre entreprise.
+Nous examinons en profondeur vos procédures, vos systèmes de contrôle interne et vos enregistrements comptables.</p>
+        <img src="../ImagesCBX/Bancário Dinheiro PNG Transparente.jpeg" alt="">
+        <p>Chaque audit est conduit dans le respect des normes professionnelles les plus strictes, afin d'apporter une assurance indépendante sur la qualité de vos comptes.Nos experts identifient les risques financiers potentiels et formulent des recommandations claires pour améliorer votre performance.Au-delà de la conformité, notre démarche d’audit s’inscrit dans une logique de création de valeur et d’optimisation continue.</p>
+         <p>La gestion de la paie requiert précision, confidentialité et conformité aux règles sociales.
+CABEX prend en charge la totalité du processus de paie pour garantir une gestion fluide. Nous préparons les bulletins de salaire, gérons les déclarations sociales et suivons les congés et absences.
+Nos experts s'assurent du respect des conventions collectives et des réglementations en vigueur.
+Nous accompagnons également nos clients dans la gestion des ressources humaines : recrutement, formation et gestion administrative du personnel.
+Avec CABEX, vous gagnez du temps et réduisez les erreurs tout en assurant la satisfaction de vos employés.</p>
+        <img src="../ImagesCBX/Salle de réunion.jpeg" alt="">
+    </div>
+    <div class="autres">
+        <img src="../ImagesCBX/UN CABINET D'EXPERTISE COMPTABLE.jpeg" alt="">
+        <img src="../ImagesCBX/Navigating Financial Success_ The Role of a Cabinet Expert Comptable in Orleans.jpeg" alt="">
+        <img src="../ImagesCBX/Mehr Erfolg des eigenen Business.jpeg" alt="">
+        <img src="../ImagesCBX/Expert-comptable, vous cherchez à attirer les….jpeg" alt="">
+    </div>
+    <footer>
+        <div class="reseaux">
+            <div class="res1">
+                <i class="fas fa-envelope"></i>
+                <span>cabexburundi@gmail.com</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-facebook"></i> 
+                <span>Cabex Burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-instagram"></i>
+                <span>CABEXbi</span> 
+            </div>
+            <div class="res1">
+                <i class="fab fa-tiktok"></i>
+                <span>CABEX burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-twitter"></i>
+                <span>CABEXBI</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-snapchat"></i>
+                <span>Cabinet Cabex</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-github"></i>
+              <span>cabexComptable</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-whatsapp"></i>
+              <span>+25762401187</span>
+            </div>
+        </div>
+        <div class="conf">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politiques de confidentialité</a>
+            <p>Transparence-Confiance-Rigueur</p>
+           <input type="text" placeholder="Faites un commentaire">
+           <p class="auteur">BIU-BST 12-015-2024</p>
+        </div>
+    </footer>
+    <p class="foot"><img src="../ImagesCBX/logoo2.png" alt="">&copy; 2025 CABEX Burundi - Tous droits réservés.</p>
+     <a href="#top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+</body>
+</html>

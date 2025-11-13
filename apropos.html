@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../font-awesome/css/all.min.css">
+  <title>À propos - CABEX</title>
+  <style>
+    * { 
+      margin: 0; 
+      padding: 0;
+       box-sizing: border-box; 
+       text-decoration: none;
+      }
+
+    body {
+      font-family: "Segoe UI", sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background-color: #f8f9fa;
+    }
+
+     header{
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightgray;
+            padding: 5px;
+            border-bottom: 1px solid lightgray;
+        }
+        header img {
+            width: 6.25rem;
+            height: 6.25rem;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar input {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px 0 0 3px;
+            outline: none;
+        }
+
+        .search-bar button {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 0 3px 3px 0;
+            cursor: pointer;
+        }
+
+        .search-bar button:hover {
+            background-color: #2980b9;
+        }
+
+        .coins{
+            display: flex;
+            gap: 1.25rem;
+            padding-right: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .coins a {
+            font-size: 1.125rem;
+        }
+        .coins a:focus {
+            background-color: white;
+            color: black;
+        }
+        .coins a:last-child{
+            border-radius: 999px;
+            background-color: rgb(79, 214, 26);
+            padding: 10px;
+            color: white;
+            width: 90px;
+            text-align: center;
+        }
+    .hero {
+      background: url('../ImagesCBX/Les\ 3\ phrases\ à\ dire\ en\ fin\ d\'entretien\ pour\ convaincre\ le\ recruteur\ -\ EDPUBS.jpeg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 6rem 1rem;
+    }
+
+    .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: rgba(255, 255, 255, 0.1);
+            background-image: url(../ImagesCBX/8949cc99c23be0e6b94f3e414ef73c2a.jpg);
+            background-repeat: repeat-x;
+            background-clip: text;
+            -webkit-background-clip: text;
+            text-shadow: 0px 0px 4px lightgray;
+            animation: text 15s ease infinite;
+        }
+
+        @keyframes text {
+            0% {
+                background-position: 0 0;
+            }
+
+            50% {
+                background-position: 2000px 0;
+            }
+        }
+    
+    .search-bar {
+            display: flex;
+            align-items: center;
+        }
+
+    .search-bar input {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px 0 0 3px;
+            outline: none;
+        }
+
+    .search-bar button {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 0 3px 3px 0;
+            cursor: pointer;
+        }
+
+    .search-bar button:hover {
+            background-color: #2980b9;
+        }
+    main {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0078d7;
+      border-left: 5px solid #00b894;
+      padding-left: 10px;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      text-align: justify;
+    }
+    .all h3 {
+      color: #00b894;
+      margin-bottom: 0.3rem;
+      font-family: Lucida handwriting;
+    }
+    .all img{
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+    }
+    .item {
+        display: flex;
+        gap: 100px;
+        margin: 50px;
+    }
+
+     /*  Styles du footer*/
+        footer{
+             background: #333;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+        }
+        footer .reseaux {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            
+        }
+        footer img {
+            width: 100px;
+            height: 100px;
+        }
+        .reseaux {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .reseaux i {
+            font-size: 20px;
+        }
+        .reseaux i:hover {
+            text-decoration: underline;
+        }
+        .reseaux .fa-envelope{
+            color: crimson;
+        }
+        .reseaux .fa-facebook{
+           color: blue;
+           background-color: white;
+           border-radius: 50%;
+        }
+        .reseaux .fa-instagram{
+            background: radial-gradient(circle at 30% 107%,#fdf497 0%, #fdf497 5%,#fd5949 45%, #d6249f 60%, #285AEB 90%);
+           width: 15px;
+           border-radius: 4px;
+        }
+        .reseaux .fa-twitter {
+           color: dodgerblue;
+            border-radius: 50%;
+        }
+        .reseaux .fa-snapchat{
+          background-color:white ;
+          border-radius: 50%;
+          color: rgb(226, 226, 26);
+        }
+        .reseaux .fa-whatsapp{
+          background-color: rgb(21, 197, 21);
+          color: white;
+          border-radius: 50%;
+        }
+        .reseaux span {
+            color: white;
+            margin-left: 10px;
+        }
+        .foot{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+        .foot img {
+            width: 50px;
+            height: 50px;
+            margin-top: 5px;
+        }
+        .conf {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .conf a {
+            text-decoration: none;
+            color: white;
+        }
+        .conf a:hover{
+            text-decoration: underline;
+        }
+        .conf input {
+            padding: 15px;
+            outline: none;
+        }
+        .conf input:focus {
+            border: 1px solid rgb(42, 204, 20) ;
+        }
+        .conf p {
+            font-style: italic;
+        }
+        #backToTop {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            background-color: rgb(37, 179, 18);
+            color: white;
+            border-radius: 5px;
+            scroll-behavior: smooth;
+}
+
+  </style>
+</head>
+<body>
+    <!--Header-->
+  <header id="top">
+        <img src="../ImagesCBX/logoCABEX.png"alt="Logo de CA">
+       <form class="search-bar">
+            <input type="search" placeholder="Rechercher...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="coins">
+            <a href="../htmlCB/index.html">Accueil</a>
+            <a href="../htmlCB/vision.html" >Vision</a>
+            <a href="../htmlCB/mission.html" >Mission</a>
+            <a href="../htmlCB/apropos.html" >A propos</a>
+            <a href="../htmlCB/services.html">Nos services</a>
+            <a href="../htmlCB/contacts.html" >Contacts</a>
+        </div>
+    </header>
+
+  <section class="hero">
+    <h2>À propos de CABEX</h2>
+  </section>
+
+  <main>
+    <section>
+      <h2>Présentation du Cabinet</h2>
+      <p>
+        <strong>CABEX</strong> est un cabinet d'expertise comptable et de conseil fondé dans le but d'accompagner les entreprises
+        dans la maîtrise de leurs ressources financières et la croissance de leurs activités.
+        Grâce à une équipe d'experts pluridisciplinaires, CABEX offre des solutions personnalisées et innovantes en matière de comptabilité, d'audit et de gestion.
+      </p>
+      <p>
+        Nous mettons un point d'honneur à bâtir une relation de confiance durable avec nos clients,
+        fondée sur la rigueur, la transparence et l'excellence professionnelle. 
+        Notre approche moderne intègre les nouvelles technologies de la finance et du numérique pour offrir un service rapide, fiable et accessible.
+      </p>
+    </section>
+
+    <section>
+      <h2>Historique de CABEX</h2>
+      <div class="all">
+        <div class="item">
+            <div class="h3">
+                <h3> 2020 - L'idée prend forme</h3>
+                <p>
+                    Un groupe de jeunes experts-comptables et conseillers financiers passionnés imagine un cabinet innovant,
+                    capable d'allier rigueur comptable et technologies modernes pour mieux servir les entreprises.Tout commence en 2020, lorsqu'un petit groupe de professionnels issus du monde de la comptabilité et du conseil décide d'unir ses compétences pour créer une structure différente, centrée sur l'écoute du client et l'innovation.
+                    Ils partageaient une même conviction : dans un environnement économique en pleine mutation, les entreprises ont besoin d'un partenaire fiable capable non seulement de maîtriser les chiffres, mais aussi de comprendre la vision et les défis de chaque organisation.
+                </p>
+            </div>
+          <img src="../ImagesCBX/Mehr Erfolg des eigenen Business.jpeg" alt="">
+        </div>
+        <div class="item">
+            <img src="../ImagesCBX/Salle de réunion.jpeg" alt="">
+            <div class="h3">
+                <h3>2021 - Fondation officielle</h3>
+                <p>
+                    Naissance officielle du cabinet <strong>CABEX</strong>. Les premières activités se concentrent sur la comptabilité, 
+                    la tenue de livres et les audits de petites et moyennes entreprises locales.En 2021, après plusieurs mois de préparation, d'analyse du marché et de développement de méthodes internes, le projet CABEX prend forme concrètement.
+                    Les fondateurs mettent en place une première équipe pluridisciplinaire — comptables, fiscalistes, conseillers financiers et spécialistes en gestion d'entreprise — afin d'offrir un service global et cohérent.
+                    Cette approche intégrée devient rapidement la marque de fabrique du cabinet.
+                </p>
+            </div>
+        </div>
+        <div class="item">
+            <div class="h3">
+                <h3>2022 - Expansion régionale</h3>
+                <p>
+                    CABEX élargit ses services à la fiscalité, à la gestion financière et au conseil stratégique.  
+                    Le cabinet commence à collaborer avec des partenaires institutionnels et des banques régionales.
+                    L'année 2022 marque une étape décisive : CABEX est officiellement enregistré en tant que cabinet d'expertise comptable et commence à accompagner ses premiers clients — des petites et moyennes entreprises issues de divers secteurs : commerce, industrie, services et ONG.
+                    Grâce à son approche rigoureuse et à son souci du détail, le cabinet gagne rapidement la confiance de ses partenaires et s'impose comme un acteur sérieux et prometteur.
+                </p>
+            </div>
+          <img src="../ImagesCBX/One-time payment_ $5,997 (save $2,000+) 6-month….jpeg" alt="">
+        </div>
+        <div class="item">
+            <img src="../ImagesCBX/Comptable – Gestionnaire Administratif (Sportif).jpeg" alt="">
+            <div class="h3">
+                <h3>2024</h3>
+                En 2024, face à la croissance de sa clientèle, CABEX étend ses services au-delà de la simple comptabilité : il propose désormais des prestations d'audit, de conseil fiscal et de stratégie financière, répondant aux besoins d'entreprises locales mais aussi d'organisations régionales.
+                Le cabinet noue des partenariats solides avec des institutions financières, des cabinets juridiques et des acteurs du secteur numérique pour enrichir ses solutions et mieux accompagner la transformation digitale de ses clients.
+
+                Porté par une vision d'excellence et de proximité, CABEX investit dès 2025 dans des outils technologiques modernes : logiciels de comptabilité en ligne, plateformes de reporting automatisé, tableaux de bord interactifs…
+                Ces innovations permettent au cabinet de renforcer sa réactivité et d'offrir à ses clients une transparence totale dans le suivi de leurs opérations financières.
+            </div>
+        </div>
+        <div class="item">
+            <div class="h3">
+                <h3>2025 - Référence comptable</h3>
+                <p>
+                    Aujourd'hui, CABEX est reconnu comme un cabinet d'expertise comptable de référence,
+                    offrant un accompagnement global et humain à ses clients dans plusieurs secteurs d'activité.
+                    Son équipe, composée d'experts passionnés et engagés, continue de placer la rigueur, la confiance et l'intégrité au cœur de chaque mission.
+                    Grâce à une approche centrée sur l'humain et la performance, CABEX est devenu un partenaire stratégique privilégié pour les entreprises désireuses de structurer, développer et pérenniser leurs activités.
+                </p>
+            </div>
+          <img src="../ImagesCBX/Liste des Cabinets d'Expertise Comptable au Sénégal - Emploi Dakar.jpeg" alt="">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+        <div class="reseaux">
+            <div class="res1">
+                <i class="fas fa-envelope"></i>
+                <span>cabexburundi@gmail.com</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-facebook"></i> 
+                <span>Cabex Burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-instagram"></i>
+                <span>CABEXbi</span> 
+            </div>
+            <div class="res1">
+                <i class="fab fa-tiktok"></i>
+                <span>CABEX burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-twitter"></i>
+                <span>CABEXBI</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-snapchat"></i>
+                <span>Cabinet Cabex</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-github"></i>
+              <span>cabexComptable</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-whatsapp"></i>
+              <span>+25762401187</span>
+            </div>
+        </div>
+        <div class="conf">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politiques de confidentialité</a>
+            <p>Transparence-Confiance-Rigueur</p>
+           <input type="text" placeholder="Faites un commentaire">
+           <p class="auteur">BIU-BST 12-015-2024</p>
+        </div>
+    </footer>
+    <p class="foot"><img src="../ImagesCBX/logoo2.png" alt="">&copy; 2025 CABEX Burundi - Tous droits réservés.</p>
+     <a href="#top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+</body>
+</html>

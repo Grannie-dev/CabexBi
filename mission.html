@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission de Cabex</title>
+  <link rel="stylesheet" href="../font-awesome/css/all.min.css">
+
+  <style>
+    /* --- STYLES GÉNÉRAUX --- */
+    :root {
+      --bg-dark: #0f172a;
+      --bg-card: #1e293b;
+      --accent: #06b6d4;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --radius: 14px;
+      --transition: all 0.4s ease;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    * { 
+      box-sizing: border-box;
+       margin: 0; 
+       padding: 0;
+       }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+       color:  #06b6d4;
+      text-decoration: none;
+       }
+    a:hover {
+       text-decoration: underline;
+       }
+
+    /* --- HEADER SECTION --- */
+      header{
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightgray;
+            padding: 5px;
+            border-bottom: 1px solid lightgray;
+        }
+        header img {
+            width: 6.25rem;
+            height: 6.25rem;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar input {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px 0 0 3px;
+            outline: none;
+        }
+
+        .search-bar button {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 0 3px 3px 0;
+            cursor: pointer;
+        }
+
+        .search-bar button:hover {
+            background-color: #2980b9;
+        }
+
+        .coins{
+            display: flex;
+            gap: 1.25rem;
+            padding-right: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .coins a {
+            font-size: 1.125rem;
+        }
+        .coins a:focus {
+            background-color: white;
+            color: black;
+        }
+        .coins a:last-child{
+            border-radius: 999px;
+            background-color: rgb(79, 214, 26);
+            padding: 10px;
+            color: white;
+            width: 90px;
+            text-align: center;
+        }
+
+    /* --- MISSIONS --- */
+    section.missions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 60px 10%;
+      background: var(--bg-dark);
+    }
+
+    .mission1 {
+      background: var(--bg-card);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: var(--transition);
+      text-align: left;
+    }
+
+    .mission1:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 30px rgba(6,182,212,0.2);
+    }
+
+    .icon {
+      font-size: 34px;
+      margin-bottom: 16px;
+      color: var(--accent);
+      display: inline-block;
+    }
+
+    .mission1 h3 {
+      margin-bottom: 10px;
+      color: #fff;
+      font-size: 20px;
+    }
+
+    .mission1 p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* --- VISION --- */
+    section.vision {
+      padding: 70px 10%;
+      text-align: center;
+      background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    }
+
+    .vision h2 {
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .vision p {
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 17px;
+    }
+
+    /* --- CITATION --- */
+    .devise {
+      text-align: center;
+      padding: 60px 20px;
+      font-style: italic;
+      color: #cbd5e1;
+      background: #0b1220;
+    }
+
+    /* --- FOOTER --- */
+    footer{
+             background: #333;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+        }
+        footer .reseaux {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            
+        }
+        footer img {
+            width: 100px;
+            height: 100px;
+        }
+        .reseaux {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .reseaux i {
+            font-size: 20px;
+        }
+        .reseaux i:hover {
+            text-decoration: underline;
+        }
+        .reseaux .fa-envelope{
+            color: crimson;
+        }
+        .reseaux .fa-facebook{
+           color: blue;
+           background-color: white;
+           border-radius: 50%;
+        }
+        .reseaux .fa-instagram{
+            background: radial-gradient(circle at 30% 107%,#fdf497 0%, #fdf497 5%,#fd5949 45%, #d6249f 60%, #285AEB 90%);
+           width: 15px;
+           border-radius: 4px;
+        }
+        .reseaux .fa-twitter {
+           color: dodgerblue;
+            border-radius: 50%;
+        }
+        .reseaux .fa-snapchat{
+          background-color:white ;
+          border-radius: 50%;
+          color: rgb(226, 226, 26);
+        }
+        .reseaux .fa-whatsapp{
+          background-color: rgb(21, 197, 21);
+          color: white;
+          border-radius: 50%;
+        }
+        .reseaux span {
+            color: white;
+            margin-left: 10px;
+        }
+        .foot{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+        .foot img {
+            width: 50px;
+            height: 50px;
+            margin-top: 5px;
+        }
+        .conf {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .conf a {
+            text-decoration: none;
+            color: white;
+        }
+        .conf a:hover{
+            text-decoration: underline;
+        }
+        .conf input {
+            padding: 15px;
+            outline: none;
+        }
+        .conf input:focus {
+            border: 1px solid rgb(42, 204, 20) ;
+        }
+        .conf p {
+            font-style: italic;
+        }
+        #backToTop {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            background-color: rgb(37, 179, 18);
+            color: white;
+            border-radius: 5px;
+            scroll-behavior: smooth;
+}
+
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 32px; }
+      header p { font-size: 16px; }
+    }
+  </style>
+</head>
+
+<body>
+   <header id="top">
+        <img src="../ImagesCBX/logoCABEX.png"alt="Logo de CA">
+       <form class="search-bar">
+            <input type="search" placeholder="Rechercher...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="coins">
+            <a href="../htmlCB/index.html">Accueil</a>
+            <a href="../htmlCB/vision.html" >Vision</a>
+            <a href="../htmlCB/mission.html" >Mission</a>
+            <a href="../htmlCB/apropos.html" >A propos</a>
+             <a href="../htmlCB/services.html">Nos services</a>
+            <a href="../htmlCB/contacts.html" >Contacts</a>
+        </div>
+    </header>
+
+  <!-- MISSIONS -->
+  <section class="missions">
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-briefcase"></i></span>
+      <h3>Tenue de comptabilité</h3>
+      <p>Assurer la fiabilité et la conformité des états financiers pour une vision claire de la performance.</p>
+    </div>
+
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-chart-column"></i></span>
+      <h3>Audit et Contrôle</h3>
+      <p>Analyser les processus financiers et améliorer la transparence pour soutenir vos décisions stratégiques.</p>
+    </div>
+
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-lightbulb"></i></span>
+      <h3>Conseil fiscal & stratégique</h3>
+      <p>Optimiser la fiscalité et accompagner les dirigeants dans leurs choix structurants.</p>
+    </div>
+
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-handshake"></i></span>
+      <h3>Accompagnement des dirigeants</h3>
+      <p>Offrir un suivi personnalisé pour aider les entrepreneurs à piloter leur croissance.</p>
+    </div>
+
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-file-invoice-dollar"></i></span>
+      <h3>Gestion de paie & RH</h3>
+      <p>Simplifier les obligations sociales et garantir la conformité des processus administratifs.</p>
+    </div>
+
+    <div class="mission1">
+      <span class="icon"><i class="fas fa-rocket"></i></span>
+      <h3>Création d'entreprise</h3>
+      <p>Soutenir les entrepreneurs dès la conception du projet, du business plan à l'immatriculation.</p>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section class="vision">
+    <h2>Notre Vision</h2>
+    <p>Nous croyons qu'une comptabilité claire et structurée est la clé du succès durable.  
+       Cabex aspire à devenir le partenaire privilégié des entreprises ambitieuses, alliant rigueur, innovation et proximité humaine.</p>
+  </section>
+
+  <!-- CITATION -->
+  <div class="devise">
+    « La transparence et la rigueur sont nos fondations.  
+     La réussite de nos clients est notre mission. »
+  </div>
+
+  <!-- FOOTER -->
+ <footer>
+        <div class="reseaux">
+            <div class="res1">
+                <i class="fas fa-envelope"></i>
+                <span>cabexburundi@gmail.com</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-facebook"></i> 
+                <span>Cabex Burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-instagram"></i>
+                <span>CABEXbi</span> 
+            </div>
+            <div class="res1">
+                <i class="fab fa-tiktok"></i>
+                <span>CABEX burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-twitter"></i>
+                <span>CABEXBI</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-snapchat"></i>
+                <span>Cabinet Cabex</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-github"></i>
+              <span>cabexComptable</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-whatsapp"></i>
+              <span>+25762401187</span>
+            </div>
+        </div>
+        <div class="conf">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politiques de confidentialité</a>
+            <p>Transparence-Confiance-Rigueur</p>
+           <input type="text" placeholder="Faites un commentaire">
+           <p class="auteur">BIU-BST 12-015-2024</p>
+        </div>
+    </footer>
+    <p class="foot"><img src="../ImagesCBX/logoo2.png" alt="">&copy; 2025 CABEX Burundi - Tous droits réservés.</p>
+     <a href="#top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+</body>
+</html>

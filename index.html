@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil-Cabinet d'Expertise Comptable</title>
+    <link rel="stylesheet" href="../font-awesome/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        body{
+            background-color: #F5F8FA;
+        }
+        header{
+            display: flex;
+            padding: 10px;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightgray;
+            padding: 5px;
+            border-bottom: 1px solid lightgray;
+        }
+        header img {
+            width: 6.25rem;
+            height: 6.25rem;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-bar input {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px 0 0 3px;
+            outline: none;
+        }
+
+        .search-bar button {
+            padding: 5px 10px;
+            border: 1px solid #ccc;
+            border-left: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 0 3px 3px 0;
+            cursor: pointer;
+        }
+
+        .search-bar button:hover {
+            background-color: #2980b9;
+        }
+
+        .coins{
+            display: flex;
+            gap: 1.25rem;
+            padding-right: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+        .coins a {
+            font-size: 1.125rem;
+        }
+        .coins a:focus {
+            background-color: white;
+            color: black;
+        }
+        .coins a:last-child{
+            border-radius: 999px;
+            background-color: rgb(79, 214, 26);
+            padding: 10px;
+            color: white;
+            width: 90px;
+            text-align: center;
+        }
+        .grand{
+           
+            display: flex;
+            justify-content: space-between;
+            padding-left: 10px;
+            position: relative;
+            height: 400px;
+        }
+        .grand::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url(../ImagesCBX/Networking.jpeg);
+            opacity: 0.7;
+            background-position: center;
+            
+            z-index: -1;
+        }
+        .gauche{
+            display: flex;
+            flex-direction: column;
+            justify-content: center ;
+            margin-left: 20px;
+        }
+        .avenir{
+            font-size: 45px;
+            text-align: right;
+            font-weight: 700;
+            font-family: 'Playfair Display',serif;
+            
+            
+        }
+        .join{
+            background-color: rgb(79, 214, 26);
+            padding: 10px;
+            width: 210px;
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+            border-radius: 5px;
+            margin-left: 240px;
+        }
+        .join i {
+            margin-left: 10px;
+        }
+        .join:hover {
+            background-color: #4a6070;
+        }
+        .principal{
+           display: flex;
+           gap: 30px;
+           margin-left: 320px;
+            position: absolute;
+            top:480px ;
+           
+        }
+        .princ1{
+             display: flex;
+             flex-direction: column;
+             background-color: whitesmoke;
+             box-shadow: 0px 0px 7px rgba(0,0,0,0.4);
+             padding: 10px;
+             width: 200px;
+             text-align: center; 
+             border-radius: 8px;
+        }
+        .princ1 i {
+            font-size: 25px;
+        }
+        .t{
+            font-weight: 700;
+            font-size: 20px
+        }
+        .princ1 .expl {
+            color: rgba(0,0,0,0.6);
+        }
+        .fa-lightbulb{
+            color: rgb(202, 202, 25);
+        }
+        .fa-check-circle{
+            color: rgb(74, 214, 18);
+        }
+        .fa-handshake {
+            color: rgb(238, 109, 16);
+        }
+        .partenaires {
+            padding-top: 200px;
+            margin: 30px;
+        }
+        .partenaires h1 {
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        .phot{
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .phot img {
+            width: 250px;
+            height: 200px;
+        }
+        .commentaires{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+        }
+        .comm1{
+            display: flex;
+            flex-direction: column;
+            background-color: #f9f9f9;
+            padding: 30px;
+        }
+        .icons{
+            display: flex;
+        }
+        .icons i {
+            color: rgb(185, 185, 11);
+            font-size: 10px;
+        }
+        .nom{
+            font-weight: 700;
+            font-size: 18px;
+        }
+        .text {
+            color: rgba(0,0,0,0.6);
+            font-size: 8px;
+            font-family: 'Dancing Script',cursive;
+        }
+   /* ---- Section Horaires ---- */
+.horaires {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.horaires h2 {
+  font-size: 2rem;
+  color: #0078d7;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.table-horaires {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 900px;
+  background: white;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-horaires th {
+  background: linear-gradient(135deg, #0078d7, #00b894);
+  color: white;
+  padding: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.table-horaires td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  font-size: 1rem;
+}
+
+.table-horaires tr:nth-child(even) {
+  background: #f3faff;
+}
+
+.table-horaires tr:hover {
+  background: #eafaf4;
+  transition: background 0.3s;
+}
+
+/* Étiquettes de statut */
+.open {
+  background: #00b894;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.closed {
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/*  Styles du footer*/
+footer{
+    background: #333;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+footer .reseaux {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer img {
+    width: 100px;
+    height: 100px;
+}
+.reseaux {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.reseaux i {
+    font-size: 20px;
+}
+.reseaux i:hover {
+    text-decoration: underline;
+}
+.reseaux .fa-envelope{
+    color: crimson;
+}
+.reseaux .fa-facebook{
+   color: blue;
+   background-color: white;
+   border-radius: 50%;
+}
+.reseaux .fa-instagram{
+    background: radial-gradient(circle at 30% 107%,#fdf497 0%, #fdf497 5%,#fd5949 45%, #d6249f 60%, #285AEB 90%);
+   width: 15px;
+   border-radius: 4px;
+}
+.reseaux .fa-twitter {
+   color: dodgerblue;
+    border-radius: 50%;
+}
+.reseaux .fa-snapchat{
+  background-color:white ;
+  border-radius: 50%;
+  color: rgb(226, 226, 26);
+}
+.reseaux .fa-whatsapp{
+  background-color: rgb(21, 197, 21);
+  color: white;
+  border-radius: 50%;
+}
+.reseaux span {
+    color: white;
+    margin-left: 10px;
+}
+.foot{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.foot img {
+    width: 50px;
+    height: 50px;
+    margin-top: 5px;
+}
+.conf {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.conf a {
+    text-decoration: none;
+    color: white;
+}
+.conf a:hover{
+    text-decoration: underline;
+}
+.conf input {
+    padding: 15px;
+    outline: none;
+}
+.conf input:focus {
+    border: 1px solid rgb(42, 204, 20) ;
+}
+.conf p {
+    font-style: italic;
+}
+.publicites{
+    display: flex;
+    background-color: whitesmoke;
+    padding: 10px;
+    gap: 30px;
+    justify-content: center;
+}
+.pub{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+.pub .rond {
+   width: 80px;
+   height: 80px;
+    background-color: rgb(42, 204, 20);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    font-size: 40px;
+    font-weight: 700;
+}
+/* ====== Style Notre Équipe - CABEX ====== */
+#equipe-section {
+  background-color: #f5f8fc;
+  padding: 70px 20px;
+  font-family: "Poppins", Arial, sans-serif;
+  color: blue;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.titre-equipe {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: blue;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.texte-intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Grille des membres */
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+/* Carte membre */
+.membre {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  padding-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.membre:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.membre img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 4px solid rgb(21, 187, 29);
+}
+
+.nom {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #003366;
+}
+
+.poste {
+  font-size: 0.95rem;
+  color: #457b9d;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: #4a6070;
+  line-height: 1.5;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .titre-equipe {
+    font-size: 1.8rem;
+  }
+  .texte-intro {
+    font-size: 0.95rem;
+  }
+}
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(37, 179, 18);
+    color: white;
+    border-radius: 5px;
+    scroll-behavior: smooth;
+}
+/* --- Section Témoignages Split --- */
+.temoignages-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  background: #f9f9f9;
+  min-height: 500px;
+}
+
+.temoignages-left {
+  flex: 1;
+  padding: 3rem;
+  overflow-y: auto;
+  max-height: 600px;
+}
+
+.temoignages-left h2 {
+  color: #0078d7;
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.temoignages-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-right: 0.5rem;
+}
+
+.temoignage-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.temoignage-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.temoignage-card h3 {
+  font-size: 1.1rem;
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.stars {
+  color: #f1c40f;
+  margin-bottom: 0.5rem;
+}
+
+.temoignage-card p {
+  color: #555;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+.temoignage-card .fa-user{
+    margin-right: 10px;
+
+}
+/* Scroll stylé */
+.temoignages-left::-webkit-scrollbar {
+  width: 8px;
+}
+.temoignages-left::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #0078d7, #00b894);
+  border-radius: 10px;
+}
+
+/* Partie droite */
+.temoignages-right {
+  flex: 1;
+  background: #eafaf4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.temoignages-right img {
+  width: 50%;
+  height: 50%;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .temoignages-split {
+    flex-direction: column;
+  }
+  .temoignages-left {
+    max-height: none;
+  }
+  .temoignages-right img {
+    height: 300px;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <header id="top">
+        <img src="../ImagesCBX/logoCABEX.png"alt="Logo de CA">
+       <form class="search-bar">
+            <input type="search" placeholder="Rechercher...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+        <div class="coins">
+            <a href="../htmlCB/accueil8.html">Accueil</a>
+            <a href="../htmlCB/vision.html" >Vision</a>
+            <a href="../htmlCB/mission.html" >Mission</a>
+            <a href="#equipe-section" >Notre equipe</a>
+            <a href="../htmlCB/apropos.html" >A propos</a>
+            <a href="../htmlCB/services.html">Nos services</a>
+            <a href="../htmlCB/contacts.html" >Contacts</a>
+        </div>
+    </header>
+    <section class="grand">
+        <div class="gauche">
+            <p class="avenir">Votre avenir financier,<br> Notre engagement</p>
+            <a href="../htmlCB/contacts.html" class="join">Contactez-nous directement<i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+    </section>
+    <div class="principal">
+        <div class="princ1">
+            <i class="fas fa-lightbulb"></i>
+            <p class="t">Transparence</p>
+            <p class="expl">
+                Chaque operation comptable est expliquee, justifiee et accessible a tout moment
+            </p>
+        </div>
+        <div class="princ1">
+            <i class="fas fa-handshake"></i>
+            <p class="t">Confiance</p>
+            <p class="expl">
+                Nous respectons la confidentialite des donnees, tenons nos engagements,et conseillons toujours dans l'interet du client
+            </p>
+        </div>
+        <div class="princ1">
+            <i class="fas fa-check-circle"></i>
+            <p class="t">Rigueur</p>
+            <p class="expl">
+                Respect des delais, conformite stricte aux normes comptables et controle qualite permanent
+            </p>
+        </div>
+    </div>
+
+    <div class="partenaires">
+        <h1>Nos partenaires</h1>
+            <div class="phot">
+                <img src="../ImagesCBX/ifclogo.jpg" alt="">
+                <img src="../ImagesCBX/jubillelogo.jpg" alt="">
+                <img src="../ImagesCBX/kcblogo.jpg" alt="">
+                <img src="../ImagesCBX/uba2.jpg" alt="">
+            </div>
+    </div>
+<div class="publicites">
+    <div class="pub">
+        <p class="rond">5</p>
+        <p>Annees d'experience</p>
+    </div>
+    <div class="pub">
+        <p class="rond">200+</p>
+        <p>Projets faits</p>
+    </div>
+    <div class="pub">
+        <p class="rond">500+</p>
+        <p>Clients satisfaits</p>
+    </div>
+</div>
+   <!-- ====== Section Notre Équipe - CABEX ====== -->
+<section id="equipe-section">
+  <div class="container">
+    <h2 class="titre-equipe">Notre Équipe</h2>
+    <p class="texte-intro">
+      Chez <strong>CABEX</strong>, notre force réside dans la compétence, l’intégrité et la rigueur
+      de notre équipe d’experts comptables et financiers.
+    </p>
+
+    <div class="equipe-grid">
+      <!-- Membre 1 -->
+      <div class="membre">
+        <img src="../ImagesCBX/Comptable - Photos _ téléchargez gratuitement des images de haute qualité _ Freepik.jpeg" alt="Photo directrice CABEX">
+        <h3 class="nom">Amina Ndayishimiye</h3>
+        <p class="poste">Directrice Générale</p>
+        <p class="description">
+          Experte-comptable diplômée, Amina supervise l’ensemble des activités du cabinet
+          et veille à la qualité des services rendus aux clients.
+        </p>
+      </div>
+
+      <!-- Membre 2 -->
+      <div class="membre">
+        <img src="../ImagesCBX/Comptable en ligne _ quel est le budget mensuel _.jpeg" alt="Photo chef comptable CABEX">
+        <h3 class="nom">Jean-Paul Manirakiza</h3>
+        <p class="poste">Chef Comptable</p>
+        <p class="description">
+          Responsable de la tenue des comptes, Jean-Paul garantit la conformité et la fiabilité
+          des états financiers de nos clients.
+        </p>
+      </div>
+
+      <!-- Membre 3 -->
+      <div class="membre">
+        <img src="../ImagesCBX/Comptable – Gestionnaire Administratif (Sportif).jpeg" alt="Photo consultante CABEX">
+        <h3 class="nom">Clarisse Iradukunda</h3>
+        <p class="poste">Consultante Financière</p>
+        <p class="description">
+          Spécialiste en gestion financière et stratégie d’investissement,
+          Clarisse accompagne les entreprises dans leur développement durable.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+   <!-- Section Témoignages -->
+<section class="temoignages-split">
+  <div class="temoignages-left">
+    <h2>Ce que disent nos clients</h2>
+    <div class="temoignages-scroll">
+
+      <div class="temoignage-card">
+        <h3><i class="fas fa-user"></i> Jean Nshimirimana</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>Travailler avec CABEX a été une expérience exceptionnelle. Une équipe sérieuse et à l’écoute.</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h3><i class="fas fa-user"></i> Abdoul Nzeyimana</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <p>Une équipe dynamique avec une excellente ambiance de travail. Je recommande vivement !</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h3><i class="fas fa-user"></i> Jean Dupont</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <p>Très satisfait du service. Le professionnalisme de CABEX est remarquable !</p>
+      </div>
+
+      <div class="temoignage-card">
+        <h3><i class="fas fa-user"></i> Emmanuel Macron</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>Très bonne collaboration ! Toujours à l'écoute et organisé. Bravo à toute l’équipe CABEX.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="temoignages-right">
+    <img src="../ImagesCBX/Expert-comptable, vous cherchez à attirer les….jpeg" alt="Équipe CABEX">
+    <img src="../ImagesCBX/Les 3 phrases à dire en fin d'entretien pour convaincre le recruteur - EDPUBS.jpeg" alt="">
+  </div>
+</section>
+
+
+    <!-- Section Horaires -->
+<section class="horaires">
+  <h2>Nos Horaires de Travail</h2>
+  <table class="table-horaires">
+    <thead>
+      <tr>
+        <th>Jour</th>
+        <th>Ouverture</th>
+        <th>Fermeture</th>
+        <th>Statut</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Lundi</td>
+        <td>08h00</td>
+        <td>17h30</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Mardi</td>
+        <td>08h00</td>
+        <td>17h30</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Mercredi</td>
+        <td>08h00</td>
+        <td>17h30</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Jeudi</td>
+        <td>08h00</td>
+        <td>17h30</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Vendredi</td>
+        <td>08h00</td>
+        <td>17h30</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Samedi</td>
+        <td>09h00</td>
+        <td>13h00</td>
+        <td><span class="open">Ouvert</span></td>
+      </tr>
+      <tr>
+        <td>Dimanche</td>
+        <td>—</td>
+        <td>—</td>
+        <td><span class="closed">Fermé</span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+    <footer>
+        <div class="reseaux">
+            <div class="res1">
+                <i class="fas fa-envelope"></i>
+                <span>cabexburundi@gmail.com</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-facebook"></i> 
+                <span>Cabex Burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-instagram"></i>
+                <span>CABEXbi</span> 
+            </div>
+
+            <div class="res1">
+                <i class="fab fa-tiktok"></i>
+                <span>CABEX burundi</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-twitter"></i>
+                <span>CABEXBI</span>
+            </div>
+            <div class="res1">
+                <i class="fab fa-snapchat"></i>
+                <span>Cabinet Cabex</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-github"></i>
+              <span>cabexComptable</span>
+            </div>
+            <div class="res1">
+              <i class="fab fa-whatsapp"></i>
+              <span>+25762401187</span>
+            </div>
+        </div>
+        <div class="conf">
+            <a href="#">Mentions Légales</a>
+            <a href="#">Politiques de confidentialité</a>
+            <p>Transparence-Confiance-Rigueur</p>
+           <input type="text" placeholder="Faites un commentaire">
+        </div>
+    </footer>
+    <p class="foot">
+        <img src="../ImagesCBX/logoo2.png" alt="">
+        <p>&copy; 2025 CABEX Burundi - Tous droits réservés.</p>
+    </p>
+     <a href="#top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+</body>
+</html>
